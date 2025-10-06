@@ -1,0 +1,1 @@
+console.log('Fekadu HUB Landing Page loaded');
